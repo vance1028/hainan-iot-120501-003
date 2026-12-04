@@ -1,0 +1,236 @@
+{
+  "observations": [
+    {
+      "reference": 7,
+      "arrival": 8,
+      "device": "old-scan",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "sweep",
+      "tick": 65527,
+      "values": [
+        1,
+        60,
+        30,
+        90,
+        1,
+        12
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 10,
+      "arrival": 11,
+      "device": "line",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "tape",
+      "tick": 12,
+      "values": [
+        41,
+        42,
+        6002,
+        8,
+        1
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 19,
+      "arrival": 20,
+      "device": "new-scan",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "points",
+      "tick": 12,
+      "values": [
+        2,
+        60,
+        42,
+        6004,
+        4,
+        1200,
+        2
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 27,
+      "arrival": 28,
+      "device": "stake",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "stake",
+      "tick": 38,
+      "values": [
+        77,
+        1,
+        14,
+        1,
+        0
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 36,
+      "arrival": 38,
+      "device": "old-scan",
+      "boot": 1,
+      "sequence": 2,
+      "channel": "sweep",
+      "tick": 20,
+      "values": [
+        1,
+        61,
+        90,
+        150,
+        2,
+        15
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 40,
+      "arrival": 42,
+      "device": "line",
+      "boot": 1,
+      "sequence": 2,
+      "channel": "tape",
+      "tick": 42,
+      "values": [
+        41,
+        42,
+        6002,
+        20,
+        2
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 54,
+      "arrival": 56,
+      "device": "new-scan",
+      "boot": 1,
+      "sequence": 2,
+      "channel": "points",
+      "tick": 47,
+      "values": [
+        3,
+        77,
+        43,
+        9015,
+        119,
+        1280,
+        3
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 59,
+      "arrival": 61,
+      "device": "stake",
+      "boot": 1,
+      "sequence": 2,
+      "channel": "stake",
+      "tick": 70,
+      "values": [
+        77,
+        1,
+        14,
+        1,
+        1
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 64,
+      "arrival": 64,
+      "device": "line",
+      "boot": 1,
+      "sequence": 3,
+      "channel": "tape",
+      "tick": 66,
+      "values": [
+        42,
+        43,
+        3000,
+        12,
+        2
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 74,
+      "arrival": 74,
+      "device": "old-scan",
+      "boot": 1,
+      "sequence": 3,
+      "channel": "sweep",
+      "tick": 58,
+      "values": [
+        2,
+        62,
+        20,
+        30,
+        2,
+        9
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 10,
+      "arrival": 83,
+      "device": "line",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "tape",
+      "tick": 12,
+      "values": [
+        41,
+        42,
+        6002,
+        8,
+        1
+      ],
+      "gateway": "aux"
+    }
+  ],
+  "requests": [
+    {
+      "id": "existing-stake",
+      "at": 22,
+      "bay": "W1",
+      "crew": "west-crew",
+      "until": 67,
+      "scan": [
+        60
+      ]
+    },
+    {
+      "id": "closure-recheck",
+      "at": 41,
+      "bays": [
+        "W2",
+        "W3"
+      ],
+      "tripod": "T1",
+      "latest": 69
+    },
+    {
+      "id": "east-claim",
+      "at": 49,
+      "bay": "E1",
+      "crew": "east-crew",
+      "until": 94
+    },
+    {
+      "id": "next-repair",
+      "at": 73,
+      "bays": [
+        "W1",
+        "W2"
+      ],
+      "use": "layout"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "venue": {
+    "bays": {
+      "W1": [
+        0,
+        3
+      ],
+      "W2": [
+        3,
+        6
+      ],
+      "W3": [
+        6,
+        9
+      ],
+      "E1": [
+        12,
+        15
+      ]
+    },
+    "controls": [
+      [
+        41,
+        0,
+        0,
+        1
+      ],
+      [
+        42,
+        6,
+        0,
+        1
+      ],
+      [
+        42,
+        6,
+        0.12,
+        2
+      ],
+      [
+        43,
+        9,
+        0,
+        2
+      ]
+    ],
+    "ceilingToleranceMm": 22,
+    "closureSamples": {
+      "S1": [
+        41,
+        42
+      ],
+      "S2": [
+        42,
+        43
+      ],
+      "S3": [
+        41,
+        43
+      ]
+    },
+    "stand": {
+      "id": "T1",
+      "holder": "west-crew",
+      "from": 26,
+      "expires": 71,
+      "setup": [
+        6,
+        11
+      ],
+      "access": [
+        38,
+        70
+      ]
+    }
+  },
+  "devices": [
+    {
+      "id": "old-scan",
+      "wire": "udp",
+      "channel": "sweep",
+      "width": 6,
+      "writable": true,
+      "fields": "站号, 片段号, 起角十分度, 终角十分度, 梁跨局部序号, 最大偏差毫米",
+      "idle": [
+        1,
+        60,
+        30,
+        90,
+        1,
+        12
+      ],
+      "clock": {
+        "offset": 65520,
+        "errorSeconds": 2
+      }
+    },
+    {
+      "id": "new-scan",
+      "wire": "http",
+      "channel": "points",
+      "width": 7,
+      "writable": true,
+      "fields": "站号, 片段号, 锚点号, X 毫米, Y 毫米, Z 毫米, 梁跨号",
+      "idle": [
+        2,
+        60,
+        42,
+        6004,
+        4,
+        1200,
+        2
+      ],
+      "clock": {
+        "offset": 65529,
+        "errorSeconds": 3
+      }
+    },
+    {
+      "id": "line",
+      "wire": "http",
+      "channel": "tape",
+      "width": 5,
+      "writable": false,
+      "fields": "控制点一, 控制点二, 实测毫米, 误差毫米, 版本",
+      "idle": [
+        41,
+        42,
+        6002,
+        8,
+        1
+      ],
+      "clock": {
+        "offset": 2,
+        "errorSeconds": 2
+      }
+    },
+    {
+      "id": "stake",
+      "wire": "http",
+      "channel": "stake",
+      "width": 5,
+      "writable": true,
+      "fields": "勘查单, 梁跨, 标记号, 签收位, 归还位",
+      "idle": [
+        77,
+        1,
+        14,
+        1,
+        0
+      ],
+      "clock": {
+        "offset": 11,
+        "errorSeconds": 3
+      }
+    }
+  ]
+}
